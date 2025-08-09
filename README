@@ -1,0 +1,89 @@
+
+# 🏠 Estate Eye
+
+Estate Eye is a modern real estate web application built with **Vite**, **React**, **Tailwind CSS**, and **Supabase**.  
+It allows users to browse, search, and manage property listings with a sleek, responsive interface.
+
+## 🚀 Features
+- 📌 Browse and search real estate listings
+- 🖼️ Image uploads via Supabase storage
+- 🔍 Filter properties by location, price, and type
+- 📱 Fully responsive design with Tailwind CSS
+- ⚡ Fast development setup with Vite
+- 🔐 User authentication with Supabase
+
+## 🛠️ Tech Stack
+- **Frontend:** React + TypeScript + Vite
+- **Styling:** Tailwind CSS
+- **Backend & Auth:** Supabase
+- **State Management:** React hooks
+- **Build Tool:** Vite
+
+## 📂 Project Structure
+```
+
+├── public/               # Static assets
+├── src/                  # Application source code
+│   ├── components/       # Reusable UI components
+│   ├── pages/            # App pages
+│   ├── utils/            # Helper functions
+│   └── App.tsx           # Root component
+├── supabase/             # Supabase configuration
+├── package.json          # Dependencies and scripts
+└── vite.config.ts        # Vite configuration
+
+````
+
+## ⚙️ Installation
+Clone the repository and install dependencies:
+```bash
+git clone https://github.com/yourusername/estate-eye.git
+cd estate-eye
+npm install
+````
+
+## ▶️ Running the Project
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173/`.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the project root with the following:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+## 🤝 Contributing
+
+Pull requests are welcome! For major changes, please open an issue first to discuss.
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+```
+
+---
+
+I can also customize this README to include **screenshots**, a **demo link**, and **deployment instructions** for Vercel/Netlify if you plan to host it.
+```
